@@ -4,7 +4,7 @@
 
 ## At a glance
 
-- 🟢 **Version 0.1.0** · Targets CK3 **1.21.0.3**.
+- 🟢 **Version 0.1.0** · Targets CK3 **1.21.1**.
 - 🟢 **Built-in compatibility with More Interactive Vassals (MIV) 5.7**, including **Oathbreaker**. **No separate compatibility patch required.** MIV is optional. Traitor Trials works standalone.
 - 🟢 Deal with defeated rebels in one automatically opened, paused hearing chain.
 - 🟢 Royal Court presentation when available, with ordinary events for other rulers. No required DLC.
